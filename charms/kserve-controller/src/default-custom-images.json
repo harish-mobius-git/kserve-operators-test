@@ -1,4 +1,4 @@
-{harishmobius
+{
     "configmap__agent": "harishmobius/kserve-agent:0.14.1-0fb8a34",
     "configmap__batcher": "harishmobius/kserve-agent:0.14.1-0fb8a34",
     "configmap__explainers__art": "harishmobius/artexplainer:0.14.1-8ace842",
